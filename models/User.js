@@ -7,25 +7,25 @@ export const User = sequelize.define(
     id: {
       type: DataTypes.UUID,
       defaultValue: DataTypes.UUIDV4,
-      primaryKey: true
+      primaryKey: true,
     },
     email: {
       type: DataTypes.STRING,
       unique: true,
       allowNull: false,
-      validate: { isEmail: true }
+      validate: { isEmail: true },
     },
     is_admin: {
       type: DataTypes.BOOLEAN,
       allowNull: false,
-      defaultValue: false
-    }
+      defaultValue: false,
+    },
   },
   {
     tableName: "users",
     schema: "public",
-    timestamps: true,             // adds createdAt, updatedAt
+    timestamps: true, // adds createdAt, updatedAt
     createdAt: "created_at",
-    updatedAt: "updated_at"
+    updatedAt: "updated_at",
   }
 );

@@ -11,12 +11,10 @@ function makeSequelizeFromEnv() {
       dialect: "postgres",
       logging: false,
       dialectOptions: {
-        ssl: { require: true, rejectUnauthorized: false } // Supabase needs SSL
-      }
+        ssl: { require: true, rejectUnauthorized: false }, // Supabase needs SSL
+      },
     });
   }
-
-
 }
 
 export const sequelize = makeSequelizeFromEnv();
